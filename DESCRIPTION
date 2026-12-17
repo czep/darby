@@ -1,0 +1,46 @@
+Package: darby
+Title: Data Analysis with R in the Browser
+Version: 0.1.0.9000
+Authors@R:
+    c(person("Scott", "Czepiel", , "scott@czep.net", role = c("aut", "cre", "cph")),
+      person(family = "Authors of the bundled JavaScript libraries",
+             role = "cph",
+             comment = "React, TanStack Query, TanStack Virtual, d3; see inst/COPYRIGHTS"))
+Description: A guided tool for exploratory data analysis. Darby runs a small
+    web server in your R session and opens a browser interface that imports
+    and manages datasets, profiles every variable, recommends plots suited to
+    each variable's distribution, flags common data quality issues, and offers
+    a data viewer with searching, sorting, filtering, sampling, and column
+    arrangement. Crosstabs and group summaries are kept as derived datasets,
+    and every step is recorded as R code so exploration stays reproducible.
+License: MIT + file LICENSE
+URL: https://github.com/czep/darby
+BugReports: https://github.com/czep/darby/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 4.4.0)
+Imports:
+    dplyr (>= 1.1.0),
+    fiery (>= 1.2.0),
+    grDevices,
+    haven,
+    jsonlite,
+    pillar,
+    readr,
+    readxl,
+    reqres,
+    rlang,
+    routr (>= 1.0.0),
+    stats,
+    tibble,
+    tools,
+    utils,
+    vctrs
+Suggests:
+    arrow,
+    nanoparquet,
+    nycflights13,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

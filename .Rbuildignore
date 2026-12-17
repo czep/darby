@@ -1,0 +1,11 @@
+^darby\.Rproj$
+^\.Rproj\.user$
+^LICENSE\.md$
+^README\.Rmd$
+^darby-app$
+^docs$
+^\.vscode$
+^\.gitignore$
+^README\.html$
+^\.gitattributes$
+^SECURITY\.md$

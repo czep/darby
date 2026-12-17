@@ -1,0 +1,10 @@
+.Rproj
+.Rproj.user
+.Rhistory
+.Rdata
+.httr-oauth
+.DS_Store
+.quarto
+.vscode/*
+darby-app/node_modules/
+darby-app/*.tsbuildinfo
